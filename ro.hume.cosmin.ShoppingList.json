@@ -1,7 +1,7 @@
 {
     "app-id" : "ro.hume.cosmin.ShoppingList",
     "runtime" : "org.gnome.Platform",
-    "runtime-version" : "49",
+    "runtime-version" : "51",
     "sdk" : "org.gnome.Sdk",
     "command" : "shopping-list",
     "finish-args" : [
